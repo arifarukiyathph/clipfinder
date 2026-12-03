@@ -25,18 +25,15 @@ Clip Finder is an AI-powered web app that finds the most engaging, "hook-worthy"
 
 2. Install the libraries:
 
-        pip install -r requirements.txt
+        ##pip install -r requirements.txt
 
 3. Create a file named .env in the project folder and add your Gemini API key:
 
-        GEMINI_API_KEY=your_key_here
+        ##GEMINI_API_KEY=your_key_here
 
 4. Start the app:
 
-        streamlit run app.py
+        ##streamlit run app.py
 
 5. Upload a video, choose a category if you like, and click "Detect Clip".
 
-## Note
-
-Never share your .env file or your API key. The .env file is not included in this repository.
